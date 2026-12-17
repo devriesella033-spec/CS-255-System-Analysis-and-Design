@@ -1,1 +1,16 @@
 # CS-255-System-Analysis-and-Design
+
+### What was the DriverPass project about? Who was the client, and what type of system did they want?
+For these projects, the client was DriverPass, a company that wanted to help students prepare for their driving tests. They wanted a web-based system where customers could access online classes, take practice tests, purchase training packages, and schedule driving lessons. The system also needed to help employees manage customer information, appointments, drivers, and vehicles. In Project One, I focused on understanding the client's needs and documenting the requirements. In Project Two, I used those requirements to create a system design.
+
+### What did you do particularly well?
+I think one thing I did well was organizing the information from the DriverPass interview and using it to understand what the system needed to accomplish. I also think I did a good job creating the UML diagrams, especially the sequence diagram for scheduling an appointment. That diagram helped me show how the customer and different parts of the system would communicate with one another. It also helped me understand how all the individual steps work together.
+
+### If you could choose one part of your work to revise, what would you pick? How would you improve it?
+If I could go back and improve one part of my work, I would focus on making my UML diagrams even clearer. While working on them, I realized how important it is to make sure the information is organized and easy for someone else to follow. I would spend more time checking the labels, connections, and steps to make sure the diagrams clearly explain how the system should function. I think that would help developers better understand the design without having to ask as many questions.
+
+### How did you interpret the user's needs and implement them into your design? Why is it important to consider the user's needs?
+I started by reviewing the DriverPass interview and identifying what the client wanted the system to do. I looked at the different people who would be using the system and what they would need access to. For example, customers needed to be able to schedule driving lessons and view their training information, while employees needed to manage appointments and customer records. I used these requirements to help create the UML diagrams and organize the design. I think understanding the user's needs is important because even if a system works correctly, it will not be very helpful if it does not accomplish what the user actually needs.
+
+### How do you approach designing software? What strategies would you use in the future?
+These projects helped me understand that designing software involves much more than just writing code. I learned that it is important to understand the problem, gather requirements, and plan how the system should work before starting development. In the future, I would continue breaking larger projects into smaller parts, using diagrams to organize my ideas, and reviewing requirements throughout the design process. I would also make sure to communicate with the client and other team members so that everyone has a clear understanding of what needs to be accomplished. This course helped me see how important planning and documentation are when developing software.
